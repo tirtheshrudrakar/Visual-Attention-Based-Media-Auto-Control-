@@ -37,7 +37,7 @@ This work with any media
 
 ## Author:
 Tirthesh Rudrakar.
-(Btech in Artificial Intelligence and Data Science# Visual-Attention-Based-Media-Auto-Control)
+(Btech in Artificial Intelligence and Data Science)
 
 
 
